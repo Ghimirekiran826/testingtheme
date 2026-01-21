@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Olla</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top info bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p>This handy little bar is great for informing visitors of various features.
+        <a href="#">Learn More</a>
+      </p>
+      <a class="pill" href="#">Free Quote</a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><span>olla.</span></a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn--primary" href="#">Free Quote</a>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="pagehero">
+    <div class="container pagehero__grid">
+      <div class="pagehero__left">
+        <h1>Blog</h1>
+      </div>
+      <div class="pagehero__right">
+        <img class="pagehero__img" src="assets/header-blog.jpg" alt="Blog header"
+             onerror="this.style.display='none';">
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog content -->
+  <section class="section">
+    <div class="container blog-layout">
+
+      <!-- LEFT: Posts -->
+      <div class="posts">
+
+        <!-- Post 1 -->
+        <article class="post">
+          <div class="post__media">
+            <img src="assets/blog1.jpg" alt="Blog post 1"
+                 onerror="this.outerHTML='<div class=&quot;img&quot; style=&quot;height:220px&quot;></div>';">
+            <div class="date-badge">
+              <b>24</b>
+              <span>JAN</span>
+            </div>
+          </div>
+
+          <div class="post__body">
+            <div class="post__meta">
+              <span>By Admin</span>
+              <span>•</span>
+              <span>Business</span>
+            </div>
+            <h3>Google inks pact for new 35-storey office</h3>
+            <p>
+              That dominion stars lights dominion divide years for fourth have don't stars is that
+              he earth it first without heaven in place seed it second morning saying.
+            </p>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="post">
+          <div class="post__media">
+            <img src="assets/blog2.jpg" alt="Blog post 2"
+                 onerror="this.outerHTML='<div class=&quot;img&quot; style=&quot;height:220px&quot;></div>';">
+            <div class="date-badge">
+              <b>18</b>
+              <span>JAN</span>
+            </div>
+          </div>
+
+          <div class="post__body">
+            <div class="post__meta">
+              <span>By Admin</span>
+              <span>•</span>
+              <span>Technology</span>
+            </div>
+            <h3>What makes a good web design?</h3>
+            <p>
+              That dominion stars lights dominion divide years for fourth have don't stars is that
+              he earth it first without heaven in place seed it second morning saying.
+            </p>
+          </div>
+        </article>
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <a href="#" class="active">1</a>
+          <a href="#">2</a>
+          <a href="#">3</a>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Sidebar -->
+      <aside class="sidebar">
+
+        <!-- Search -->
+        <div class="box">
+          <h4>Search</h4>
+          <form class="search">
+            <input type="text" placeholder="Search Keyword">
+            <button type="submit">🔍</button>
+          </form>
+        </div>
+
+        <!-- Categories -->
+        <div class="box">
+          <h4>Category</h4>
+          <div class="list">
+            <a href="#"><span>Restaurant food</span><span>(37)</span></a>
+            <a href="#"><span>Travel news</span><span>(10)</span></a>
+            <a href="#"><span>Modern technology</span><span>(03)</span></a>
+            <a href="#"><span>Product</span><span>(11)</span></a>
+            <a href="#"><span>Inspiration</span><span>(21)</span></a>
+          </div>
+        </div>
+
+        <!-- Recent posts -->
+        <div class="box">
+          <h4>Recent Post</h4>
+
+          <div class="recent-item">
+            <div class="thumb"></div>
+            <div>
+              <strong>From life was you fish...</strong>
+              <div class="muted">January 12, 2026</div>
+            </div>
+          </div>
+
+          <div class="recent-item">
+            <div class="thumb"></div>
+            <div>
+              <strong>The Amazing Hubble</strong>
+              <div class="muted">January 10, 2026</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tags -->
+        <div class="box">
+          <h4>Tag Clouds</h4>
+          <div class="tags">
+            <span class="tag">project</span>
+            <span class="tag">love</span>
+            <span class="tag">technology</span>
+            <span class="tag">travel</span>
+            <span class="tag">restaurant</span>
+            <span class="tag">life style</span>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <div class="logo logo--footer">olla.</div>
+        <p class="sub sub--light">
+          Create your amazing website with Olla. Facilisis ac eget mauris nulla enim a diam posuere vel eleifend augue.
+        </p>
+        <a class="btn btn--ghost" href="#">Start Free Trial</a>
+      </div>
+
+      <div class="footer__cols">
+        <div class="fcol">
+          <h4>Quick Links</h4>
+          <a href="portfolio.html">Work</a>
+          <a href="services.html">Services</a>
+          <a href="#">Products</a>
+          <a href="#">Tips & Tricks</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Support</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Submit Ticket</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Newsletter</h4>
+          <p class="sub sub--light">Subscribe newsletter to get updates..</p>
+          <form class="newsletter">
+            <input type="email" placeholder="Enter your email">
+            <button class="btn btn--primary">→</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>Copyright ©2026 All rights reserved | This template is made with ♥ by Colorlib</p>
+    </div>
+  </footer>
+
+</body>
+</html>

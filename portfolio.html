@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Olla</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top info bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p>This handy little bar is great for informing visitors of various features.
+        <a href="#">Learn More</a>
+      </p>
+      <a class="pill" href="#">Free Quote</a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><span>olla.</span></a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn--primary" href="#">Free Quote</a>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="pagehero">
+    <div class="container pagehero__grid">
+      <div class="pagehero__left">
+        <h1>Portfolio</h1>
+      </div>
+      <div class="pagehero__right">
+        <!-- optional image -->
+        <img class="pagehero__img" src="assets/header-portfolio.jpg" alt="Portfolio header"
+             onerror="this.style.display='none';">
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio section -->
+  <section class="section">
+    <div class="container center">
+      <h2>Projects we have done.</h2>
+      <p class="sub">
+        Combine sections from Olla's vast component library and create beautiful.
+      </p>
+
+      <div class="portfolio-grid">
+        <img src="assets/p1.jpg" alt="Project 1"
+             onerror="this.outerHTML='<div class=&quot;img&quot;></div>';">
+        <img src="assets/p2.jpg" alt="Project 2"
+             onerror="this.outerHTML='<div class=&quot;img&quot;></div>';">
+        <img src="assets/p3.jpg" alt="Project 3"
+             onerror="this.outerHTML='<div class=&quot;img&quot;></div>';">
+        <img src="assets/p4.jpg" alt="Project 4"
+             onerror="this.outerHTML='<div class=&quot;img&quot;></div>';">
+        <img src="assets/p5.jpg" alt="Project 5"
+             onerror="this.outerHTML='<div class=&quot;img&quot;></div>';">
+        <img src="assets/p6.jpg" alt="Project 6"
+             onerror="this.outerHTML='<div class=&quot;img&quot;></div>';">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <div class="logo logo--footer">olla.</div>
+        <p class="sub sub--light">
+          Create your amazing website with Olla. Facilisis ac eget mauris nulla enim a diam posuere vel eleifend augue.
+        </p>
+        <a class="btn btn--ghost" href="#">Start Free Trial</a>
+      </div>
+
+      <div class="footer__cols">
+        <div class="fcol">
+          <h4>Quick Links</h4>
+          <a href="portfolio.html">Work</a>
+          <a href="services.html">Services</a>
+          <a href="#">Products</a>
+          <a href="#">Tips & Tricks</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Support</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Submit Ticket</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Newsletter</h4>
+          <p class="sub sub--light">Subscribe newsletter to get updates..</p>
+          <form class="newsletter" action="#" method="post">
+            <input type="email" placeholder="Enter your email" required />
+            <button class="btn btn--primary" type="submit">→</button>
+          </form>
+
+          <div class="social">
+            <a href="#">f</a>
+            <a href="#">i</a>
+            <a href="#">in</a>
+            <a href="#">y</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>Copyright ©2026 All rights reserved | This template is made with ♥ by Colorlib</p>
+    </div>
+  </footer>
+
+</body>
+</html>

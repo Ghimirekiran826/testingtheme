@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Olla</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top info bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p>This handy little bar is great for informing visitors of various features.
+        <a href="#">Learn More</a>
+      </p>
+      <a class="pill" href="#">Free Quote</a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><span>olla.</span></a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn--primary" href="#">Free Quote</a>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="pagehero">
+    <div class="container pagehero__grid">
+      <div class="pagehero__left">
+        <h1>About</h1>
+      </div>
+      <div class="pagehero__right">
+        <!-- Put an image: assets/header-about.jpg -->
+        <img class="pagehero__img" src="assets/header-about.jpg" alt="About header"
+             onerror="this.style.display='none';">
+      </div>
+    </div>
+  </section>
+
+  <!-- Features (same style as Home) -->
+  <section class="section section--muted">
+    <div class="container">
+      <div class="center">
+        <h2>Olla helps you to spruk your product’s features.</h2>
+        <p class="sub">Combine sections from Olla's vast component library and create beautiful.</p>
+      </div>
+
+      <div class="cards3">
+        <article class="card">
+          <div class="icon">∞</div>
+          <h3>Unlimited Components</h3>
+          <p>Combine sections from Olla's vast component library and create beautiful.</p>
+        </article>
+
+        <article class="card card--warm">
+          <div class="icon">✦</div>
+          <h3>Awesome Support</h3>
+          <p>Combine sections from Olla's vast component library and create beautiful.</p>
+        </article>
+
+        <article class="card card--cool">
+          <div class="icon">⤢</div>
+          <h3>Responsive Design</h3>
+          <p>Combine sections from Olla's vast component library and create beautiful.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split section -->
+  <section class="section">
+    <div class="container split">
+      <div class="split__media">
+        <img class="img img--leftA" src="assets/about1.jpg" alt="About image 1"
+             onerror="this.outerHTML='<div class=&quot;img img--leftA&quot;></div>';">
+        <img class="img img--leftB" src="assets/about2.jpg" alt="About image 2"
+             onerror="this.outerHTML='<div class=&quot;img img--leftB&quot;></div>';">
+      </div>
+
+      <div class="split__content">
+        <h2>All the features you’d expect.</h2>
+        <p class="sub">
+          A powerful suite of features to help you build fast and functional layouts.
+          Olla is perfect for building websites of almost any kind.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature">
+            <h4>Tons of pre-made sections</h4>
+            <p>Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+          </div>
+          <div class="feature">
+            <h4>Complete CMS integration</h4>
+            <p>Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+          </div>
+          <div class="feature">
+            <h4>Stellar after-sales support</h4>
+            <p>Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark band -->
+  <section class="band">
+    <div class="container band__inner">
+      <div class="band__text">
+        <h2>You'll be in good company.</h2>
+        <p class="sub sub--light">
+          A powerful suite of features to help you build fast and functional layouts.
+        </p>
+        <a class="btn btn--ghost" href="#">Meet Our Customers</a>
+      </div>
+
+      <div class="logos">
+        <span>SLAMP</span>
+        <span>synCenta</span>
+        <span>GDR 360</span>
+        <span>BLUMP</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (copy exactly from index.html footer) -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <div class="logo logo--footer">olla.</div>
+        <p class="sub sub--light">
+          Create your amazing website with Olla. Facilisis ac eget mauris nulla enim a diam posuere vel eleifend augue.
+        </p>
+        <a class="btn btn--ghost" href="#">Start Free Trial</a>
+      </div>
+
+      <div class="footer__cols">
+        <div class="fcol">
+          <h4>Quick Links</h4>
+          <a href="portfolio.html">Work</a>
+          <a href="services.html">Services</a>
+          <a href="#">Products</a>
+          <a href="#">Tips & Tricks</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Support</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Submit Ticket</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Newsletter</h4>
+          <p class="sub sub--light">Subscribe newsletter to get updates..</p>
+          <form class="newsletter" action="#" method="post">
+            <input type="email" placeholder="Enter your email" required />
+            <button class="btn btn--primary" type="submit">→</button>
+          </form>
+
+          <div class="social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">i</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="YouTube">y</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>Copyright ©2026 All rights reserved | This template is made with ♥ by Colorlib</p>
+    </div>
+  </footer>
+
+</body>
+</html>

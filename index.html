@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olla — Business Template</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top info bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <p>This handy little bar is great for informing visitors of various features.
+        <a href="#">Learn More</a>
+      </p>
+      <a class="pill" href="#">Free Quote</a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><span>olla.</span></a>
+
+      <!-- IMPORTANT: These are separate pages -->
+      <nav class="nav__links" aria-label="Primary">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn--primary" href="#">Free Quote</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="hero">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1>A complete business solution<br />Build your website in record time.</h1>
+
+        <p>
+          Combine sections from Olla's vast component library and create beautiful layouts.
+          Facilis ac eget mauris nulla enim a diam posuere vel eleifend augue.
+        </p>
+
+        <form class="quote" action="#" method="post">
+          <input type="email" placeholder="Enter your email" required />
+          <button type="submit" class="btn btn--primary">Get Free Quote</button>
+        </form>
+
+        <p class="hero__small">
+          Combine sections from Olla's vast component library and create beautiful.
+        </p>
+      </div>
+
+      <div class="hero__media">
+        <!-- Put a real image in assets/hero.jpg -->
+        <img class="img img--hero" src="assets/hero.jpg" alt="Hero image" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=&quot;img img--hero&quot;></div>';">
+      </div>
+    </div>
+  </main>
+
+  <!-- Feature cards -->
+  <section class="section section--muted">
+    <div class="container">
+      <div class="center">
+        <h2>Olla helps you to spruk your product’s features.</h2>
+        <p class="sub">Combine sections from Olla's vast component library and create beautiful.</p>
+      </div>
+
+      <div class="cards3">
+        <article class="card">
+          <div class="icon">∞</div>
+          <h3>Unlimited Components</h3>
+          <p>Combine sections from Olla's vast component library and create beautiful.</p>
+        </article>
+
+        <article class="card card--warm">
+          <div class="icon">✦</div>
+          <h3>Awesome Support</h3>
+          <p>Combine sections from Olla's vast component library and create beautiful.</p>
+        </article>
+
+        <article class="card card--cool">
+          <div class="icon">⤢</div>
+          <h3>Responsive Design</h3>
+          <p>Combine sections from Olla's vast component library and create beautiful.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split section -->
+  <section class="section">
+    <div class="container split">
+      <div class="split__media">
+        <img class="img img--leftA" src="assets/about1.jpg" alt="About image 1"
+             onerror="this.outerHTML='<div class=&quot;img img--leftA&quot;></div>';">
+        <img class="img img--leftB" src="assets/about2.jpg" alt="About image 2"
+             onerror="this.outerHTML='<div class=&quot;img img--leftB&quot;></div>';">
+      </div>
+
+      <div class="split__content">
+        <h2>All the features you’d expect.</h2>
+        <p class="sub">
+          A powerful suite of features to help you build fast and functional layouts.
+          Olla is perfect for building websites of almost any kind.
+        </p>
+
+        <div class="feature-list">
+          <div class="feature">
+            <h4>Tons of pre-made sections</h4>
+            <p>Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+          </div>
+          <div class="feature">
+            <h4>Complete CMS integration</h4>
+            <p>Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+          </div>
+          <div class="feature">
+            <h4>Stellar after-sales support</h4>
+            <p>Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dark band -->
+  <section class="band">
+    <div class="container band__inner">
+      <div class="band__text">
+        <h2>You'll be in good company.</h2>
+        <p class="sub sub--light">
+          A powerful suite of features to help you build fast and functional layouts.
+        </p>
+        <a class="btn btn--ghost" href="#">Meet Our Customers</a>
+      </div>
+
+      <div class="logos">
+        <span>SLAMP</span>
+        <span>synCenta</span>
+        <span>GDR 360</span>
+        <span>BLUMP</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + image -->
+  <section class="section">
+    <div class="container split split--reverse">
+      <div class="split__content">
+        <h2>Work fast, create beautifully.</h2>
+        <p class="sub">Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+
+        <div class="faq">
+          <details open>
+            <summary>Complete CMS integration?</summary>
+            <p>Yes. You can connect your content and manage it easily with a CMS workflow.</p>
+          </details>
+          <details>
+            <summary>What impacts my car insurance price?</summary>
+            <p>This is placeholder text matching the template layout.</p>
+          </details>
+          <details>
+            <summary>What does car insurance cover?</summary>
+            <p>This is placeholder text matching the template layout.</p>
+          </details>
+        </div>
+      </div>
+
+      <div class="split__media">
+        <img class="img img--rightA" src="assets/faq.jpg" alt="FAQ image"
+             onerror="this.outerHTML='<div class=&quot;img img--rightA&quot;></div>';">
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section section--muted">
+    <div class="container pricing">
+      <div class="pricing__text">
+        <h2>Build beautiful, feature-complete websites.</h2>
+        <ul>
+          <li>Brand identity and website</li>
+          <li>We developed a new flexible identity</li>
+        </ul>
+      </div>
+
+      <div class="pricing__card">
+        <div class="toggle">
+          <span class="toggle__active">Yearly</span>
+          <span>Monthly</span>
+        </div>
+
+        <div class="price">
+          <span class="price__currency">$</span>
+          <span class="price__value">20</span>
+          <span class="price__meta">/ month<br />per user, per month</span>
+        </div>
+
+        <a class="btn btn--primary btn--block" href="#">Start Free Trial</a>
+        <p class="tiny">Free 30 day trial • No credit card required</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="center">
+        <h2>They use Olla to create great websites.</h2>
+        <p class="sub">Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue.</p>
+      </div>
+
+      <div class="testimonials">
+        <article class="tcard">
+          <p>Facilisis ac eget mauris nulla enim a diam. Posuere vel eleifend augue laoreet non.</p>
+          <div class="tmeta">
+            <div class="avatar"></div>
+            <div>
+              <strong>Bob Frapples</strong>
+              <div class="muted">CEO at Colorlin</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tcard">
+          <p>Olla is perfect for building websites of almost any kind. Fast layouts, clean UI.</p>
+          <div class="tmeta">
+            <div class="avatar"></div>
+            <div>
+              <strong>Bob Frapples</strong>
+              <div class="muted">CEO at Colorlin</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tcard">
+          <p>Combine sections from Olla's vast component library and create beautiful, functional websites.</p>
+          <div class="tmeta">
+            <div class="avatar"></div>
+            <div>
+              <strong>Bob Frapples</strong>
+              <div class="muted">CEO at Colorlin</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section section--muted">
+    <div class="container">
+      <div class="center">
+        <h2>Projects we have done.</h2>
+        <p class="sub">Combine sections from Olla's vast component library and create beautiful.</p>
+      </div>
+
+      <div class="projects">
+        <img class="project img img--p1" src="assets/p1.jpg" alt="Project 1"
+             onerror="this.outerHTML='<div class=&quot;project img img--p1&quot;></div>';">
+        <img class="project img img--p2" src="assets/p2.jpg" alt="Project 2"
+             onerror="this.outerHTML='<div class=&quot;project img img--p2&quot;></div>';">
+        <img class="project img img--p3" src="assets/p3.jpg" alt="Project 3"
+             onerror="this.outerHTML='<div class=&quot;project img img--p3&quot;></div>';">
+      </div> 
+
+   
+      
+
+    </div>
+
+
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__top">
+      <div class="footer__brand">
+        <div class="logo logo--footer">olla.</div>
+        <p class="sub sub--light">
+          Create your amazing website with Olla. Facilisis ac eget mauris nulla enim a diam posuere vel eleifend augue.
+        </p>
+        <a class="btn btn--ghost" href="#">Start Free Trial</a>
+      </div>
+
+      <div class="footer__cols">
+        <div class="fcol">
+          <h4>Quick Links</h4>
+          <a href="portfolio.html">Work</a>
+          <a href="services.html">Services</a>
+          <a href="#">Products</a>
+          <a href="#">Tips & Tricks</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Support</h4>
+          <a href="#">FAQ</a>
+          <a href="#">Submit Ticket</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="fcol">
+          <h4>Newsletter</h4>
+          <p class="sub sub--light">Subscribe newsletter to get updates..</p>
+          <form class="newsletter" action="#" method="post">
+            <input type="email" placeholder="Enter your email" required />
+            <button class="btn btn--primary" type="submit">→</button>
+          </form>
+
+          <div class="social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">i</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="YouTube">y</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>Copyright ©2026 All rights reserved | This template is made with ♥ by Colorlib</p>
+    </div>
+  </footer>
+
+</body>
+</html>
